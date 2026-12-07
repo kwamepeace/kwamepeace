@@ -1,36 +1,22 @@
-<h1>Hi, I'm Elvis! <br/><a href="https://https://github.com/kwamepeace">Backend Developer student</a>, <a href="https://www.linkedin.com/in/elvis-nkrumah-ofori/">Cybersecurity enthusiast</a>, <a href="https://www.youtube.com/@elvisnkrumahofori529">Gamer</a></h1>
+### Hi, I'm Elvis Ofori Nkrumah
 
-<h2>👨‍💻 Software Development Projects:</h2>
+Doctor of Pharmacy (PharmD) graduate and full-stack software developer based in Ghana. Co-founder and CTO at **DFX**, building digital health tools, offline-first pharmacy software, and web/mobile applications.
 
-    
+#### Selected Projects
+- **DFX** — Medicine supply-chain traceability platform tracking batches from manufacturer to patient with an append-only Django event log, signed trip QR codes, a React/TypeScript dispatch dashboard, and an offline-first Flutter field app.
+- **PharmaCare PMS** ([site](https://pms-tracking-api.vercel.app)) — Offline-first desktop pharmacy management system (Electron, React, SQLite FTS5, Next.js, Supabase) with FEFO batch tracking, drug-interaction checks, Ghana STG counselling points, and cloud sync.
+- **Paediatric Dosing & Dispensing Calculator** ([`dosing_assistant`](https://github.com/kwamepeace/dosing_assistant)) — Deterministic paediatric dosing tool comparing Ghana STG and WHO recommendations side by side (TypeScript, React, Vitest, Supabase).
+- **Life OS** — Local-first personal finance and productivity PWA + native Android app sharing a Supabase backend (Next.js, Kotlin, Jetpack Compose, Room).
+- **KinoWave** ([`kinowave`](https://github.com/kwamepeace/kinowave)) — Live TV and 24/7 film streaming app for Android and web powered by `iptv-org` (Kotlin, Jetpack Compose, Media3 ExoPlayer, React).
+- **Client Work** — Built and launched [Dermapharm](https://www.dermapharmglobal.com) (pharmacist-led skincare e-commerce) and [Nafex Travels](https://www.nafextravels.com) (public site, admin platform, and client portal).
 
-<h2>📺 Certifications</h2>
+#### Tech Stack
+- **Languages:** TypeScript, Python, Kotlin, Dart, SQL
+- **Web & Backend:** Next.js, React, Django / Django REST Framework, Node.js, PostgreSQL, Supabase, Prisma
+- **Desktop & Mobile:** Electron, SQLite (FTS5), Jetpack Compose, Flutter
 
+#### Clinical & Research Focus
+PharmD (University of Health and Allied Sciences, Ho). Thesis on prescriber adherence to STI treatment guidelines across 595 hospital records. Interested in clinical pharmacy, antimicrobial stewardship, pharmacovigilance, and health informatics.
 
-
-<h2> 🤳 Connect with me:</h2>
-
-[<img align="left" alt="ElvisNkrumah | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="ElvisNkrumah | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="ElvisNkrumah | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="ElvisNkrumah | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
-
-[twitter]: https://x.com/KwamePeace3?t=jyp-ayfg7mLQYDzzg8XAfQ&s=09
-[youtube]: https://www.youtube.com/@elvisnkrumahofori529
-[instagram]: https://www.instagram.com/elvisofori977/
-[linkedin]: https://www.linkedin.com/in/elvis-nkrumah-ofori/
-
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Connect
+[Portfolio](https://kwamepeace.vercel.app) · [LinkedIn](https://www.linkedin.com/in/elvis-nkrumah-ofori/) · [X](https://x.com/KwamePeace3) · [YouTube](https://www.youtube.com/@elvisnkrumahofori529) · [Email](mailto:elvisofori977@gmail.com)
